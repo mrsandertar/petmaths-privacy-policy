@@ -1,7 +1,7 @@
-# PetMaths privacy information
+# PetMaths · Privacy policy
 
-Dedicated public site for PetMaths privacy information only. No application code or assets.
+Public privacy policy for PetMaths only. No app code, assets, analytics, scripts or external fonts.
 
-Status: neutral information page; the complete policy remains a private draft pending confirmation of email handling and deletion.
+Languages: [Español](https://mrsandertar.github.io/petmaths-privacy-policy/#es), [English](https://mrsandertar.github.io/petmaths-privacy-policy/#en), [Italiano](https://mrsandertar.github.io/petmaths-privacy-policy/#it), [Português (Brasil)](https://mrsandertar.github.io/petmaths-privacy-policy/#pt), [Deutsch](https://mrsandertar.github.io/petmaths-privacy-policy/#de), [Français](https://mrsandertar.github.io/petmaths-privacy-policy/#fr).
 
-Languages: es, en, it, pt-BR, de, fr. No JavaScript, trackers, external fonts or paid services.
+Updated: 2026-11-28. Hosted on GitHub Pages.
